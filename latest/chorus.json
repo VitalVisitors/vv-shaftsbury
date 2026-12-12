@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-12",
+ "clip_sec": 6.33,
+ "style": 6,
+ "order": [
+  "Eastern Bluebird",
+  "American Crow",
+  "Red-bellied Woodpecker"
+ ],
+ "clips": [
+  "2026/12/sialia_sialis_99p_20261212T085520Z.m4a",
+  "2026/12/corvus_brachyrhynchos_79p_20261212T075608Z.m4a",
+  "2026/12/melanerpes_carolinus_86p_20261212T091405Z.m4a"
+ ]
+}

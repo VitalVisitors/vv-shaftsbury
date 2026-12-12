@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-12",
+ "updated": "2026-12-12T09:14:47",
+ "species": [
+  {
+   "name": "Red-bellied Woodpecker",
+   "sci": "Melanerpes carolinus",
+   "count": 1,
+   "first": "09:14",
+   "times": [
+    "09:14"
+   ],
+   "best": [
+    [
+     8,
+     9
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "slug": "red-bellied-woodpecker",
+   "art": "birds/red-bellied-woodpecker.webp"
+  },
+  {
+   "name": "Eastern Bluebird",
+   "sci": "Sialia sialis",
+   "count": 1,
+   "first": "08:55",
+   "times": [
+    "08:55"
+   ],
+   "best": [
+    [
+     8,
+     9
+    ]
+   ],
+   "slug": "eastern-bluebird",
+   "art": "birds/eastern-bluebird.webp"
+  },
+  {
+   "name": "Barred Owl",
+   "sci": "Strix varia",
+   "count": 1,
+   "first": "02:39",
+   "times": [
+    "02:39"
+   ],
+   "best": [
+    [
+     2,
+     3
+    ],
+    [
+     18,
+     19
+    ]
+   ],
+   "slug": "barred-owl",
+   "art": "birds/barred-owl.webp"
+  },
+  {
+   "name": "American Crow",
+   "sci": "Corvus brachyrhynchos",
+   "count": 1,
+   "first": "07:56",
+   "times": [
+    "07:56"
+   ],
+   "best": [
+    [
+     11,
+     12
+    ]
+   ],
+   "slug": "american-crow",
+   "art": "birds/american-crow.webp"
+  }
+ ],
+ "hourly": [
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}
