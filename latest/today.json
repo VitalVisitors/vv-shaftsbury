@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-17",
+ "updated": "2026-12-17T18:07:02",
+ "species": [
+  {
+   "name": "Red-bellied Woodpecker",
+   "sci": "Melanerpes carolinus",
+   "count": 6,
+   "first": "15:42",
+   "times": [
+    "15:42",
+    "15:43",
+    "15:53",
+    "16:04"
+   ],
+   "best": [
+    [
+     8,
+     10
+    ],
+    [
+     15,
+     17
+    ]
+   ],
+   "slug": "red-bellied-woodpecker",
+   "art": "birds/red-bellied-woodpecker.webp"
+  },
+  {
+   "name": "Downy Woodpecker",
+   "sci": "Dryobates pubescens",
+   "count": 4,
+   "first": "08:00",
+   "times": [
+    "08:00",
+    "08:37",
+    "08:47",
+    "16:28"
+   ],
+   "best": [
+    [
+     8,
+     10
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "slug": "downy-woodpecker",
+   "art": "birds/downy-woodpecker.webp"
+  },
+  {
+   "name": "White-throated Sparrow",
+   "sci": "Zonotrichia albicollis",
+   "count": 3,
+   "first": "07:16",
+   "times": [
+    "07:16",
+    "10:03",
+    "17:22"
+   ],
+   "best": [
+    [
+     9,
+     10
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "slug": "white-throated-sparrow",
+   "art": "birds/white-throated-sparrow.webp"
+  },
+  {
+   "name": "Hairy Woodpecker",
+   "sci": "Leuconotopicus villosus",
+   "count": 3,
+   "first": "16:09",
+   "times": [
+    "16:09",
+    "16:11"
+   ],
+   "best": [
+    [
+     7,
+     8
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "slug": "hairy-woodpecker",
+   "art": "birds/hairy-woodpecker.webp"
+  },
+  {
+   "name": "Yellow-bellied Sapsucker",
+   "sci": "Sphyrapicus varius",
+   "count": 2,
+   "first": "14:46",
+   "times": [
+    "14:46",
+    "15:21"
+   ],
+   "best": [
+    [
+     14,
+     16
+    ]
+   ],
+   "slug": "yellow-bellied-sapsucker",
+   "art": "birds/yellow-bellied-sapsucker.webp"
+  },
+  {
+   "name": "Northern Flicker",
+   "sci": "Colaptes auratus",
+   "count": 2,
+   "first": "14:40",
+   "times": [
+    "14:40",
+    "15:00"
+   ],
+   "best": [
+    [
+     14,
+     15
+    ]
+   ],
+   "slug": "northern-flicker",
+   "art": "birds/northern-flicker.webp"
+  },
+  {
+   "name": "Carolina Wren",
+   "sci": "Thryothorus ludovicianus",
+   "count": 2,
+   "first": "17:10",
+   "times": [
+    "17:10",
+    "17:11"
+   ],
+   "best": [
+    [
+     9,
+     10
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "slug": "carolina-wren",
+   "art": "birds/carolina-wren.webp"
+  },
+  {
+   "name": "White-breasted Nuthatch",
+   "sci": "Sitta carolinensis",
+   "count": 1,
+   "first": "11:14",
+   "times": [
+    "11:14"
+   ],
+   "best": [
+    [
+     11,
+     12
+    ]
+   ],
+   "slug": "white-breasted-nuthatch",
+   "art": "birds/white-breasted-nuthatch.webp"
+  },
+  {
+   "name": "American Crow",
+   "sci": "Corvus brachyrhynchos",
+   "count": 1,
+   "first": "09:57",
+   "times": [
+    "09:57"
+   ],
+   "best": [
+    [
+     11,
+     12
+    ]
+   ],
+   "slug": "american-crow",
+   "art": "birds/american-crow.webp"
+  }
+ ],
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  3,
+  1,
+  1,
+  1,
+  0,
+  0,
+  2,
+  6,
+  6,
+  3,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}
