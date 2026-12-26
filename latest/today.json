@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-26",
+ "updated": "2026-12-26T00:07:02",
+ "species": [],
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "outside": {
+  "since": "2026-12-23",
+  "hours": {
+   "8": [
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 1,
+     "count": 4,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Eastern Towhee",
+     "slug": "eastern-towhee",
+     "days": 1,
+     "count": 4,
+     "art": "birds/eastern-towhee.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/red-bellied-woodpecker.webp"
+    }
+   ],
+   "10": [
+    {
+     "name": "American Crow",
+     "slug": "american-crow",
+     "days": 1,
+     "count": 5,
+     "art": "birds/american-crow.webp"
+    },
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/downy-woodpecker.webp"
+    }
+   ],
+   "18": [
+    {
+     "name": "Barred Owl",
+     "slug": "barred-owl",
+     "days": 1,
+     "count": 1,
+     "art": "birds/barred-owl.webp"
+    }
+   ],
+   "19": [
+    {
+     "name": "Barred Owl",
+     "slug": "barred-owl",
+     "days": 1,
+     "count": 2,
+     "art": "birds/barred-owl.webp"
+    }
+   ],
+   "13": [
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 2,
+     "count": 4,
+     "art": "birds/red-bellied-woodpecker.webp"
+    },
+    {
+     "name": "Eastern Towhee",
+     "slug": "eastern-towhee",
+     "days": 1,
+     "count": 5,
+     "art": "birds/eastern-towhee.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 2,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/downy-woodpecker.webp"
+    }
+   ],
+   "17": [
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 2,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/carolina-wren.webp"
+    }
+   ],
+   "7": [
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 2,
+     "count": 5,
+     "art": "birds/white-throated-sparrow.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/downy-woodpecker.webp"
+    }
+   ],
+   "16": [
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/downy-woodpecker.webp"
+    },
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/red-bellied-woodpecker.webp"
+    }
+   ],
+   "11": [
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 1,
+     "count": 3,
+     "art": "birds/tufted-titmouse.webp"
+    }
+   ],
+   "14": [
+    {
+     "name": "Red-bellied Woodpecker",
+     "slug": "red-bellied-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/red-bellied-woodpecker.webp"
+    }
+   ]
+  }
+ }
+}

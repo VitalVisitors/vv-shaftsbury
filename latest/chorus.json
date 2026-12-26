@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-25",
+ "clip_sec": 3.0,
+ "style": 6,
+ "order": [
+  "White-throated Sparrow",
+  "White-throated Sparrow",
+  "White-throated Sparrow",
+  "Eastern Towhee",
+  "Eastern Towhee",
+  "Eastern Towhee",
+  "Eastern Towhee"
+ ],
+ "clips": [
+  "2026/12/zonotrichia_albicollis_78p_20261225T072110Z.m4a",
+  "2026/12/zonotrichia_albicollis_85p_20261225T075234Z.m4a",
+  "2026/12/zonotrichia_albicollis_79p_20261225T075308Z.m4a",
+  "2026/12/pipilo_erythrophthalmus_88p_20261225T083929Z.m4a",
+  "2026/12/pipilo_erythrophthalmus_84p_20261225T083952Z.m4a",
+  "2026/12/pipilo_erythrophthalmus_81p_20261225T084020Z.m4a",
+  "2026/12/pipilo_erythrophthalmus_79p_20261225T084117Z.m4a"
+ ]
+}
