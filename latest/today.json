@@ -1,0 +1,252 @@
+{
+ "date": "2027-01-02",
+ "updated": "2027-01-02T00:07:03",
+ "species": [],
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "outside": {
+  "since": "2026-12-30",
+  "hours": {
+   "9": [
+    {
+     "name": "Carolina Chickadee",
+     "slug": "carolina-chickadee",
+     "days": 1,
+     "count": 2,
+     "art": "birds/carolina-chickadee.webp"
+    },
+    {
+     "name": "Winter Wren",
+     "slug": "winter-wren",
+     "days": 1,
+     "count": 2,
+     "art": "birds/winter-wren.webp"
+    },
+    {
+     "name": "Cedar Waxwing",
+     "slug": "cedar-waxwing",
+     "days": 1,
+     "count": 1,
+     "art": "birds/cedar-waxwing.webp"
+    }
+   ],
+   "11": [
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 4,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "Mourning Dove",
+     "slug": "mourning-dove",
+     "days": 1,
+     "count": 1,
+     "art": "birds/mourning-dove.webp"
+    },
+    {
+     "name": "Winter Wren",
+     "slug": "winter-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/winter-wren.webp"
+    }
+   ],
+   "8": [
+    {
+     "name": "Carolina Chickadee",
+     "slug": "carolina-chickadee",
+     "days": 1,
+     "count": 7,
+     "art": "birds/carolina-chickadee.webp"
+    },
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/carolina-wren.webp"
+    }
+   ],
+   "10": [
+    {
+     "name": "Carolina Chickadee",
+     "slug": "carolina-chickadee",
+     "days": 2,
+     "count": 4,
+     "art": "birds/carolina-chickadee.webp"
+    },
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 2,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 1,
+     "count": 2,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ],
+   "13": [
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "Tufted Titmouse",
+     "slug": "tufted-titmouse",
+     "days": 1,
+     "count": 1,
+     "art": "birds/tufted-titmouse.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ],
+   "17": [
+    {
+     "name": "Carolina Wren",
+     "slug": "carolina-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/carolina-wren.webp"
+    },
+    {
+     "name": "Eastern Towhee",
+     "slug": "eastern-towhee",
+     "days": 1,
+     "count": 1,
+     "art": "birds/eastern-towhee.webp"
+    },
+    {
+     "name": "Winter Wren",
+     "slug": "winter-wren",
+     "days": 1,
+     "count": 1,
+     "art": "birds/winter-wren.webp"
+    }
+   ],
+   "16": [
+    {
+     "name": "Cedar Waxwing",
+     "slug": "cedar-waxwing",
+     "days": 1,
+     "count": 2,
+     "art": "birds/cedar-waxwing.webp"
+    },
+    {
+     "name": "Eastern Towhee",
+     "slug": "eastern-towhee",
+     "days": 1,
+     "count": 2,
+     "art": "birds/eastern-towhee.webp"
+    },
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 1,
+     "count": 1,
+     "art": "birds/downy-woodpecker.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ],
+   "7": [
+    {
+     "name": "Downy Woodpecker",
+     "slug": "downy-woodpecker",
+     "days": 3,
+     "count": 3,
+     "art": "birds/downy-woodpecker.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ],
+   "14": [
+    {
+     "name": "Mourning Dove",
+     "slug": "mourning-dove",
+     "days": 1,
+     "count": 4,
+     "art": "birds/mourning-dove.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ],
+   "15": [
+    {
+     "name": "Mourning Dove",
+     "slug": "mourning-dove",
+     "days": 2,
+     "count": 2,
+     "art": "birds/mourning-dove.webp"
+    },
+    {
+     "name": "White-throated Sparrow",
+     "slug": "white-throated-sparrow",
+     "days": 1,
+     "count": 1,
+     "art": "birds/white-throated-sparrow.webp"
+    }
+   ]
+  }
+ }
+}
